@@ -1,25 +1,25 @@
 class Faro < Formula
   desc "Terminal client for Signal, built for people who live in tmux"
   homepage "https://getfaro.dev"
-  version "0.2.1"
+  version "0.2.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/harababurel/faro/releases/download/v0.2.1/faro-aarch64-apple-darwin.tar.xz"
-      sha256 "7cd453490c04a5c033427fe5d5c135430e8adc1ce559903fdea028e6eb5be5b9"
+      url "https://github.com/harababurel/faro/releases/download/v0.2.2/faro-aarch64-apple-darwin.tar.xz"
+      sha256 "11e85a006d38ae61e8856e70bc446ecc514232347db5649e5a5e80e9b455a5eb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/harababurel/faro/releases/download/v0.2.1/faro-x86_64-apple-darwin.tar.xz"
-      sha256 "0e2ccddf05dbff21be755fcbe674126fa340b52b25d2e3373692d216b81891af"
+      url "https://github.com/harababurel/faro/releases/download/v0.2.2/faro-x86_64-apple-darwin.tar.xz"
+      sha256 "794c3208f695f448ec68a4eb28e17aad5c736fda57a10ae8aa4acf776e55e2db"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/harababurel/faro/releases/download/v0.2.1/faro-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4207a78e24e9dda638c6337b423c4b5e23c842302ec16ad7814e9df9c57f44b0"
+      url "https://github.com/harababurel/faro/releases/download/v0.2.2/faro-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "2e9d3007fe4e91d33424a35c919bf3c0a29bf4e9694b5b8ac23e20e21f2a6a03"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/harababurel/faro/releases/download/v0.2.1/faro-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f2373d4a6b7aaa511cd5ca2e212a4389d1464de14c0fc2ef80ef2b48d7a2bf2f"
+      url "https://github.com/harababurel/faro/releases/download/v0.2.2/faro-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1ef957bf74a816693997ea51139198701f11718ffa2f87b78bad666769080031"
     end
   end
   license "AGPL-3.0-only"
